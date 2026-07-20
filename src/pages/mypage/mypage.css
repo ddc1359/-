@@ -1,0 +1,141 @@
+.mypage-container {
+  max-width: 900px;
+  margin: 60px auto;
+  padding: 40px;
+  background: #fff;
+  border-radius: 20px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+}
+
+.mypage-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.mypage-header button {
+  background: #ff7f30;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 12px;
+  cursor: pointer;
+}
+.mypage-header button:hover {
+  background: #ff6920;
+}
+
+.mypage-section {
+  margin-top: 40px;
+  border-top: 1px solid #eee;
+  padding-top: 20px;
+}
+
+.mypage-list {
+  list-style: none;
+  padding: 0;
+  margin-top: 10px;
+}
+
+.mypage-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 15px 20px;
+  margin-bottom: 10px;
+  transition: background 0.2s;
+}
+.mypage-item:hover {
+  background: #fafafa;
+}
+.mypage-item button {
+  background: #ff7f30;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 6px 10px;
+  cursor: pointer;
+}
+.mypage-item button:hover {
+  background: #ff6920;
+}
+
+.empty {
+  color: #999;
+  font-size: 0.9rem;
+}
+
+/* ❤️ 찜한 여행지 카드 스타일 */
+.fav-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 18px;
+  margin-top: 16px;
+}
+
+.fav-card {
+  border: 1px solid #e5e7eb;
+  border-radius: 14px;
+  background: #fff;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  transition: transform 0.2s ease;
+}
+.fav-card:hover {
+  transform: translateY(-4px);
+}
+
+.fav-img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+}
+
+.fav-info {
+  padding: 14px;
+}
+.fav-info h4 {
+  margin: 0 0 4px;
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+.fav-info .city {
+  color: #666;
+  font-size: 0.9rem;
+  margin-bottom: 4px;
+}
+
+.tags {
+  margin-top: 6px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  font-size: 12px;
+  color: #555;
+}
+.tag {
+  background: #f3f4f6;
+  border-radius: 999px;
+  padding: 2px 6px;
+  border: 1px solid #e5e7eb;
+}
+
+.remove-btn {
+  background: #ff7f30;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 6px 10px;
+  margin-top: 8px;
+  cursor: pointer;
+}
+.remove-btn:hover {
+  background: #ff6920;
+}
+.mypage-buttons {
+  display: flex;
+  gap: 8px;
+}
